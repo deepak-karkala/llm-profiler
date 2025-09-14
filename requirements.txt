@@ -1,0 +1,9 @@
+torch>=2.3.0
+transformers>=4.50.0
+accelerate>=0.34.0
+vllm>=0.7.0
+numpy>=1.26
+pandas>=2.2
+rich>=13.7
+psutil>=5.9
+tqdm>=4.66
